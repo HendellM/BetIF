@@ -1,0 +1,111 @@
+C:\Programação\winform\IFSPBet\IFSP BET\bin\Debug\Resources\Images\aguia.jpg
+C:\Programação\winform\IFSPBet\IFSP BET\bin\Debug\Resources\Images\ioio.jpg
+C:\Programação\winform\IFSPBet\IFSP BET\bin\Debug\Resources\Images\loxodontus.jpg
+C:\Programação\winform\IFSPBet\IFSP BET\bin\Debug\Resources\Images\stalin.png
+C:\Programação\winform\IFSPBet\IFSP BET\bin\Debug\Resources\Images\trick.jpg
+C:\Programação\winform\IFSPBet\IFSP BET\bin\Debug\Resources\Images\xibungo.png
+C:\Programação\winform\IFSPBet\IFSP BET\bin\Debug\Resources\Videos\anuncio1.mp4
+C:\Programação\winform\IFSPBet\IFSP BET\bin\Debug\Resources\Videos\anuncio2.mp4
+C:\Programação\winform\IFSPBet\IFSP BET\bin\Debug\Resources\Videos\anuncio3.mp4
+C:\Programação\winform\IFSPBet\IFSP BET\bin\Debug\Resources\Videos\anuncio4.mp4
+C:\Programação\winform\IFSPBet\IFSP BET\bin\Debug\Resources\Videos\anuncio5.mp4
+C:\Programação\winform\IFSPBet\IFSP BET\bin\Debug\Resources\Videos\anuncio6.mp4
+C:\Programação\winform\IFSPBet\IFSP BET\bin\Debug\IFSP BET.exe.config
+C:\Programação\winform\IFSPBet\IFSP BET\bin\Debug\IFSP BET.exe
+C:\Programação\winform\IFSPBet\IFSP BET\bin\Debug\IFSP BET.pdb
+C:\Programação\winform\IFSPBet\IFSP BET\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Programação\winform\IFSPBet\IFSP BET\bin\Debug\Microsoft.Bcl.Cryptography.dll
+C:\Programação\winform\IFSPBet\IFSP BET\bin\Debug\Microsoft.Bcl.TimeProvider.dll
+C:\Programação\winform\IFSPBet\IFSP BET\bin\Debug\Microsoft.Data.SqlClient.dll
+C:\Programação\winform\IFSPBet\IFSP BET\bin\Debug\Microsoft.Data.SqlClient.Extensions.Abstractions.dll
+C:\Programação\winform\IFSPBet\IFSP BET\bin\Debug\Microsoft.Data.SqlClient.Internal.Logging.dll
+C:\Programação\winform\IFSPBet\IFSP BET\bin\Debug\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Programação\winform\IFSPBet\IFSP BET\bin\Debug\Microsoft.Extensions.Caching.Memory.dll
+C:\Programação\winform\IFSPBet\IFSP BET\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Programação\winform\IFSPBet\IFSP BET\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Programação\winform\IFSPBet\IFSP BET\bin\Debug\Microsoft.Extensions.Options.dll
+C:\Programação\winform\IFSPBet\IFSP BET\bin\Debug\Microsoft.Extensions.Primitives.dll
+C:\Programação\winform\IFSPBet\IFSP BET\bin\Debug\Microsoft.IdentityModel.Abstractions.dll
+C:\Programação\winform\IFSPBet\IFSP BET\bin\Debug\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Programação\winform\IFSPBet\IFSP BET\bin\Debug\Microsoft.IdentityModel.Logging.dll
+C:\Programação\winform\IFSPBet\IFSP BET\bin\Debug\Microsoft.IdentityModel.Protocols.dll
+C:\Programação\winform\IFSPBet\IFSP BET\bin\Debug\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Programação\winform\IFSPBet\IFSP BET\bin\Debug\Microsoft.IdentityModel.Tokens.dll
+C:\Programação\winform\IFSPBet\IFSP BET\bin\Debug\System.Buffers.dll
+C:\Programação\winform\IFSPBet\IFSP BET\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\Programação\winform\IFSPBet\IFSP BET\bin\Debug\System.IdentityModel.Tokens.Jwt.dll
+C:\Programação\winform\IFSPBet\IFSP BET\bin\Debug\System.IO.Pipelines.dll
+C:\Programação\winform\IFSPBet\IFSP BET\bin\Debug\System.Memory.dll
+C:\Programação\winform\IFSPBet\IFSP BET\bin\Debug\System.Numerics.Vectors.dll
+C:\Programação\winform\IFSPBet\IFSP BET\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Programação\winform\IFSPBet\IFSP BET\bin\Debug\System.Security.Cryptography.Pkcs.dll
+C:\Programação\winform\IFSPBet\IFSP BET\bin\Debug\System.Text.Encodings.Web.dll
+C:\Programação\winform\IFSPBet\IFSP BET\bin\Debug\System.Text.Json.dll
+C:\Programação\winform\IFSPBet\IFSP BET\bin\Debug\System.Threading.Channels.dll
+C:\Programação\winform\IFSPBet\IFSP BET\bin\Debug\System.Threading.RateLimiting.dll
+C:\Programação\winform\IFSPBet\IFSP BET\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Programação\winform\IFSPBet\IFSP BET\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Programação\winform\IFSPBet\IFSP BET\bin\Debug\Microsoft.Bcl.Cryptography.xml
+C:\Programação\winform\IFSPBet\IFSP BET\bin\Debug\Microsoft.Bcl.TimeProvider.xml
+C:\Programação\winform\IFSPBet\IFSP BET\bin\Debug\Microsoft.Data.SqlClient.xml
+C:\Programação\winform\IFSPBet\IFSP BET\bin\Debug\Microsoft.Data.SqlClient.Extensions.Abstractions.xml
+C:\Programação\winform\IFSPBet\IFSP BET\bin\Debug\Microsoft.Data.SqlClient.Internal.Logging.xml
+C:\Programação\winform\IFSPBet\IFSP BET\bin\Debug\Microsoft.Extensions.Caching.Abstractions.xml
+C:\Programação\winform\IFSPBet\IFSP BET\bin\Debug\Microsoft.Extensions.Caching.Memory.xml
+C:\Programação\winform\IFSPBet\IFSP BET\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+C:\Programação\winform\IFSPBet\IFSP BET\bin\Debug\Microsoft.Extensions.Logging.Abstractions.xml
+C:\Programação\winform\IFSPBet\IFSP BET\bin\Debug\Microsoft.Extensions.Options.xml
+C:\Programação\winform\IFSPBet\IFSP BET\bin\Debug\Microsoft.Extensions.Primitives.xml
+C:\Programação\winform\IFSPBet\IFSP BET\bin\Debug\Microsoft.IdentityModel.Abstractions.xml
+C:\Programação\winform\IFSPBet\IFSP BET\bin\Debug\Microsoft.IdentityModel.JsonWebTokens.xml
+C:\Programação\winform\IFSPBet\IFSP BET\bin\Debug\Microsoft.IdentityModel.Logging.xml
+C:\Programação\winform\IFSPBet\IFSP BET\bin\Debug\Microsoft.IdentityModel.Protocols.xml
+C:\Programação\winform\IFSPBet\IFSP BET\bin\Debug\Microsoft.IdentityModel.Protocols.OpenIdConnect.xml
+C:\Programação\winform\IFSPBet\IFSP BET\bin\Debug\Microsoft.IdentityModel.Tokens.xml
+C:\Programação\winform\IFSPBet\IFSP BET\bin\Debug\System.Buffers.xml
+C:\Programação\winform\IFSPBet\IFSP BET\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\Programação\winform\IFSPBet\IFSP BET\bin\Debug\System.IdentityModel.Tokens.Jwt.xml
+C:\Programação\winform\IFSPBet\IFSP BET\bin\Debug\System.IO.Pipelines.xml
+C:\Programação\winform\IFSPBet\IFSP BET\bin\Debug\System.Memory.xml
+C:\Programação\winform\IFSPBet\IFSP BET\bin\Debug\System.Numerics.Vectors.xml
+C:\Programação\winform\IFSPBet\IFSP BET\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Programação\winform\IFSPBet\IFSP BET\bin\Debug\System.Security.Cryptography.Pkcs.xml
+C:\Programação\winform\IFSPBet\IFSP BET\bin\Debug\System.Text.Encodings.Web.xml
+C:\Programação\winform\IFSPBet\IFSP BET\bin\Debug\System.Text.Json.xml
+C:\Programação\winform\IFSPBet\IFSP BET\bin\Debug\System.Threading.Channels.xml
+C:\Programação\winform\IFSPBet\IFSP BET\bin\Debug\System.Threading.RateLimiting.xml
+C:\Programação\winform\IFSPBet\IFSP BET\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Programação\winform\IFSPBet\IFSP BET\bin\Debug\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Programação\winform\IFSPBet\IFSP BET\bin\Debug\de\Microsoft.Data.SqlClient.resources.dll
+C:\Programação\winform\IFSPBet\IFSP BET\bin\Debug\es\Microsoft.Data.SqlClient.resources.dll
+C:\Programação\winform\IFSPBet\IFSP BET\bin\Debug\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Programação\winform\IFSPBet\IFSP BET\bin\Debug\it\Microsoft.Data.SqlClient.resources.dll
+C:\Programação\winform\IFSPBet\IFSP BET\bin\Debug\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Programação\winform\IFSPBet\IFSP BET\bin\Debug\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Programação\winform\IFSPBet\IFSP BET\bin\Debug\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Programação\winform\IFSPBet\IFSP BET\bin\Debug\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Programação\winform\IFSPBet\IFSP BET\bin\Debug\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Programação\winform\IFSPBet\IFSP BET\bin\Debug\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Programação\winform\IFSPBet\IFSP BET\bin\Debug\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Programação\winform\IFSPBet\IFSP BET\bin\Debug\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Programação\winform\IFSPBet\IFSP BET\bin\Debug\Interop.WMPLib.dll
+C:\Programação\winform\IFSPBet\IFSP BET\bin\Debug\AxInterop.WMPLib.dll
+C:\Programação\winform\IFSPBet\IFSP BET\obj\Debug\IFSP BET.csproj.AssemblyReference.cache
+C:\Programação\winform\IFSPBet\IFSP BET\obj\Debug\Interop.WMPLib.dll
+C:\Programação\winform\IFSPBet\IFSP BET\obj\Debug\AxInterop.WMPLib.dll
+C:\Programação\winform\IFSPBet\IFSP BET\obj\Debug\IFSP BET.csproj.ResolveComReference.cache
+C:\Programação\winform\IFSPBet\IFSP BET\obj\Debug\IFSP_BET.FormPrincipal.resources
+C:\Programação\winform\IFSPBet\IFSP BET\obj\Debug\IFSP_BET.Properties.Resources.resources
+C:\Programação\winform\IFSPBet\IFSP BET\obj\Debug\IFSP_BET.UserControls.Autenticação.UCCadastro.resources
+C:\Programação\winform\IFSPBet\IFSP BET\obj\Debug\IFSP_BET.UserControls.Autenticação.UCLogin.resources
+C:\Programação\winform\IFSPBet\IFSP BET\obj\Debug\IFSP_BET.UserControls.UCCarregamento.resources
+C:\Programação\winform\IFSPBet\IFSP BET\obj\Debug\IFSP_BET.UserControls.Jogos.UCCaraCoroa.resources
+C:\Programação\winform\IFSPBet\IFSP BET\obj\Debug\IFSP_BET.UserControls.Jogos.UCTigrinho.resources
+C:\Programação\winform\IFSPBet\IFSP BET\obj\Debug\IFSP_BET.UserControls.Principal.UCAnuncio.resources
+C:\Programação\winform\IFSPBet\IFSP BET\obj\Debug\IFSP_BET.UserControls.Principal.UCHome.resources
+C:\Programação\winform\IFSPBet\IFSP BET\obj\Debug\IFSP BET.csproj.GenerateResource.cache
+C:\Programação\winform\IFSPBet\IFSP BET\obj\Debug\IFSP BET.csproj.CoreCompileInputs.cache
+C:\Programação\winform\IFSPBet\IFSP BET\obj\Debug\IFSP BET.csproj.Up2Date
+C:\Programação\winform\IFSPBet\IFSP BET\obj\Debug\IFSP BET.exe
+C:\Programação\winform\IFSPBet\IFSP BET\obj\Debug\IFSP BET.pdb
+C:\Programação\winform\IFSPBet\IFSP BET\obj\Debug\IFSP_BET.UserControls.Jogos.UCVinteUm.resources
