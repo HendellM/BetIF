@@ -103,6 +103,26 @@ namespace IFSP_BET.Properties {
         /// <summary>
         ///   Consulta um recurso localizado do tipo System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap aviator_banner {
+            get {
+                object obj = ResourceManager.GetObject("aviator_banner", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Consulta um recurso localizado do tipo System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap aviator_logo {
+            get {
+                object obj = ResourceManager.GetObject("aviator_logo", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Consulta um recurso localizado do tipo System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap barzinho {
             get {
                 object obj = ResourceManager.GetObject("barzinho", resourceCulture);

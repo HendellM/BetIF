@@ -57,6 +57,9 @@ namespace IFSP_BET
                 case "VinteUm":
                     IrParaVinteUm();
                     break;
+                case "Aviator":
+                    IrParaAviator();
+                    break;
                 default:
                     MessageBox.Show("Este jogo ainda não está disponível.");
                     break;
@@ -84,6 +87,12 @@ namespace IFSP_BET
         private void IrParaVinteUm()
         {
             var jogo = new UCVinteUm();
+            jogo.Voltar += (s, e) => IrParaHome();
+            MostrarTela(jogo);
+        }
+        private void IrParaAviator()
+        {
+            var jogo = new UCAviator();
             jogo.Voltar += (s, e) => IrParaHome();
             MostrarTela(jogo);
         }

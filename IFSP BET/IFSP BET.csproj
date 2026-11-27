@@ -199,6 +199,9 @@
     <Compile Include="UserControls\Jogos\UCApostaEsportiva.cs">
       <SubType>UserControl</SubType>
     </Compile>
+    <Compile Include="UserControls\Jogos\UCAviator.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
     <Compile Include="UserControls\Jogos\UCCaraCoroa.cs">
       <SubType>UserControl</SubType>
     </Compile>
@@ -392,6 +395,9 @@
   </ItemGroup>
   <ItemGroup>
     <None Include="Resources\Images\vintedois_logo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Images\aviator_banner.jpg" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
   <Import Project="packages\Microsoft.Data.SqlClient.SNI.7.1.0\build\net462\Microsoft.Data.SqlClient.SNI.targets" Condition="Exists('packages\Microsoft.Data.SqlClient.SNI.7.1.0\build\net462\Microsoft.Data.SqlClient.SNI.targets')" />

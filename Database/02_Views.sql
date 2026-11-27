@@ -1,7 +1,6 @@
 USE IFSP_BET;
 GO
 
--- Quem mais ganhou
 CREATE OR ALTER VIEW vw_RankingGanhos AS
 SELECT TOP 10
        u.Nome            AS Jogador,
@@ -14,7 +13,6 @@ HAVING SUM(p.Resultado) > 0
 ORDER BY TotalGanho DESC;
 GO
 
--- Quem mais perdeu
 CREATE OR ALTER VIEW vw_RankingPerdas AS
 SELECT TOP 10
        u.Nome            AS Jogador,
@@ -27,7 +25,6 @@ HAVING SUM(p.Resultado) < 0
 ORDER BY TotalPerdido DESC;
 GO
 
--- Histórico detalhado (junta três tabelas)
 CREATE OR ALTER VIEW vw_HistoricoPartidas AS
 SELECT p.Id,
        u.Nome AS Jogador,

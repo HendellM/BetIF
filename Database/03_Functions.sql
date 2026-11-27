@@ -1,7 +1,6 @@
 USE IFSP_BET;
 GO
 
--- 1) Hash da senha, num lugar só
 CREATE OR ALTER FUNCTION fn_HashSenha (@Senha VARCHAR(30))
 RETURNS VARBINARY(32)
 AS
@@ -10,7 +9,6 @@ BEGIN
 END;
 GO
 
--- 2) O nome já está em uso? (1 = sim, 0 = não)
 CREATE OR ALTER FUNCTION fn_NomeEmUso (@Nome VARCHAR(20))
 RETURNS BIT
 AS
@@ -20,7 +18,6 @@ BEGIN
 END;
 GO
 
--- 3) Soma de tudo que o jogador ganhou ou perdeu
 CREATE OR ALTER FUNCTION fn_TotalResultado (@UsuarioId INT)
 RETURNS DECIMAL(12,2)
 AS
@@ -35,7 +32,6 @@ BEGIN
 END;
 GO
 
--- 4) Título caricato conforme o total
 CREATE OR ALTER FUNCTION fn_TituloJogador (@Total DECIMAL(12,2))
 RETURNS VARCHAR(30)
 AS
@@ -50,7 +46,6 @@ BEGIN
 END;
 GO
 
--- 5) Últimas 10 partidas de um jogador (devolve uma tabela)
 CREATE OR ALTER FUNCTION fn_UltimasPartidas (@UsuarioId INT)
 RETURNS TABLE
 AS

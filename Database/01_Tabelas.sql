@@ -5,14 +5,12 @@ GO
 USE IFSP_BET;
 GO
 
--- Apagar: filhas primeiro, mães depois
 DROP TABLE IF EXISTS Partida;
 DROP TABLE IF EXISTS CreditoAnuncio;
 DROP TABLE IF EXISTS Jogo;
 DROP TABLE IF EXISTS Usuario;
 GO
 
--- Criar: mães primeiro, filhas depois
 CREATE TABLE Usuario (
     Id           INT IDENTITY(1,1) PRIMARY KEY,
     Nome         VARCHAR(20)    NOT NULL UNIQUE,

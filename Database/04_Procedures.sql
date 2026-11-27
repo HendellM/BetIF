@@ -1,7 +1,6 @@
 USE IFSP_BET;
 GO
 
--- 1) Cadastro
 CREATE OR ALTER PROCEDURE usp_CadastrarUsuario
     @Nome  VARCHAR(20),
     @Senha VARCHAR(30),
@@ -23,7 +22,6 @@ BEGIN
 END;
 GO
 
--- 2) Login: devolve os dados do usuário ou dá erro
 CREATE OR ALTER PROCEDURE usp_Login
     @Nome  VARCHAR(20),
     @Senha VARCHAR(30)
@@ -41,7 +39,6 @@ BEGIN
 END;
 GO
 
--- 3) Registrar partida: grava o histórico e atualiza o saldo, tudo ou nada
 CREATE OR ALTER PROCEDURE usp_RegistrarPartida
     @UsuarioId INT,
     @JogoId    INT,
@@ -85,7 +82,6 @@ BEGIN
 END;
 GO
 
--- 4) Creditar anúncio em vídeo
 CREATE OR ALTER PROCEDURE usp_CreditarAnuncio
     @UsuarioId INT,
     @Valor     DECIMAL(12,2)
