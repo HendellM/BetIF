@@ -15,6 +15,7 @@ namespace IFSP_BET.UserControls.Jogos
     {
         private const int JogoId = 1;
         private const int AtrasoGanhoMaximo = 1200;
+        private const int PausaTurbo = 350;
 
         public event EventHandler Voltar;
 
@@ -22,7 +23,9 @@ namespace IFSP_BET.UserControls.Jogos
         private readonly GradeTigrinho gradeTigrinho;
         private readonly AnimacaoGanhoMaximo _animacaoMaximo;
         private readonly Timer _timerMaximo = new Timer { Interval = AtrasoGanhoMaximo };
+        private readonly Timer _timerAuto = new Timer { Interval = PausaTurbo };
         private decimal _premioMaximo;
+        private bool _autoRodando;
 
         public UCTigrinho()
         {
@@ -62,7 +65,14 @@ namespace IFSP_BET.UserControls.Jogos
             Controls.Add(_animacaoMaximo);
 
             _timerMaximo.Tick += TimerMaximo_Tick;
+            _timerAuto.Tick += TimerAuto_Tick;
             Resize += (s, e) => _animacaoMaximo.Bounds = ClientRectangle;
+
+            Disposed += (s, e) =>
+            {
+                _timerMaximo.Dispose();
+                _timerAuto.Dispose();
+            };
         }
 
         private void UCTigrinho_Load(object sender, EventArgs e)
@@ -82,14 +92,28 @@ namespace IFSP_BET.UserControls.Jogos
 
         private void btnGirar_Click(object sender, EventArgs e)
         {
+            if (_autoRodando)
+            {
+                _autoRodando = false;
+                return;
+            }
+
             if (gradeTigrinho.Girando) return;
 
+            _autoRodando = chkTurbo.Checked;
+            IniciarGiro();
+        }
+
+        private void IniciarGiro()
+        {
             decimal aposta = nudAposta.Value;
 
             if (aposta > Sessao.Saldo)
             {
+                _autoRodando = false;
                 MessageBox.Show("Saldo insuficiente para essa aposta.", "Atenção",
                                 MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                LiberarControles();
                 return;
             }
 
@@ -102,8 +126,10 @@ namespace IFSP_BET.UserControls.Jogos
             }
             catch (SqlException ex)
             {
+                _autoRodando = false;
                 MessageBox.Show(Conexao.MensagemDeErro(ex), "Erro",
                                 MessageBoxButtons.OK, MessageBoxIcon.Error);
+                LiberarControles();
                 return;
             }
 
@@ -114,6 +140,7 @@ namespace IFSP_BET.UserControls.Jogos
             lblResultado.Text = "";
             lblSaldo.Text = "Saldo: " + (saldoAntes - aposta).ToString("C");
 
+            gradeTigrinho.Turbo = chkTurbo.Checked;
             gradeTigrinho.Girar(r.Grade, () => AoTerminarGiro(r));
         }
 
@@ -124,21 +151,42 @@ namespace IFSP_BET.UserControls.Jogos
             if (r.Premiadas.Count == 0)
             {
                 lblResultado.Text = "Não foi dessa vez...";
-                LiberarControles();
-                return;
             }
-
-            gradeTigrinho.Destacar(r.Premiadas.SelectMany(p => MotorTigrinho.Linhas[p.Linha]), r.Jackpot);
-            lblResultado.Text = "Prêmio: " + r.PremioTotal.ToString("C");
+            else
+            {
+                gradeTigrinho.Destacar(r.Premiadas.SelectMany(p => MotorTigrinho.Linhas[p.Linha]), r.Jackpot);
+                lblResultado.Text = "Prêmio: " + r.PremioTotal.ToString("C");
+            }
 
             if (r.Jackpot)
             {
+                _autoRodando = false;
                 _premioMaximo = r.PremioTotal;
                 _timerMaximo.Start();
                 return;
             }
 
+            if (_autoRodando && !Sessao.SemDinheiro && nudAposta.Value <= Sessao.Saldo)
+            {
+                _timerAuto.Start();
+                return;
+            }
+
+            _autoRodando = false;
             LiberarControles();
+        }
+
+        private void TimerAuto_Tick(object sender, EventArgs e)
+        {
+            _timerAuto.Stop();
+
+            if (!_autoRodando)
+            {
+                LiberarControles();
+                return;
+            }
+
+            IniciarGiro();
         }
 
         private void TimerMaximo_Tick(object sender, EventArgs e)
@@ -157,13 +205,15 @@ namespace IFSP_BET.UserControls.Jogos
 
         private void TravarControles()
         {
-            btnGirar.Enabled = false;
+            btnGirar.Enabled = _autoRodando;
             nudAposta.Enabled = false;
             btnVoltar.Enabled = false;
+            chkTurbo.Enabled = false;
         }
 
         private void LiberarControles()
         {
+            chkTurbo.Enabled = true;
             btnVoltar.Enabled = true;
             AjustarAposta();
 
@@ -187,16 +237,26 @@ namespace IFSP_BET.UserControls.Jogos
             nudAposta.Enabled = !semDinheiro;
         }
 
-        
+        protected override bool ProcessCmdKey(ref Message msg, Keys keyData)
+        {
+            if (keyData == (Keys.Control | Keys.J))
+            {
+                if (!gradeTigrinho.Girando && !_autoRodando && !_animacaoMaximo.Visible && !_timerMaximo.Enabled)
+                {
+                    TravarControles();
+                    _premioMaximo = Math.Max(nudAposta.Value, 1m) * 150m;
+                    TimerMaximo_Tick(this, EventArgs.Empty);
+                }
+
+                return true;
+            }
+
+            return base.ProcessCmdKey(ref msg, keyData);
+        }
 
         private void btnVoltar_Click(object sender, EventArgs e)
         {
             Voltar?.Invoke(this, EventArgs.Empty);
-        }
-
-        private void nudAposta_ValueChanged(object sender, EventArgs e)
-        {
-
         }
     }
 }

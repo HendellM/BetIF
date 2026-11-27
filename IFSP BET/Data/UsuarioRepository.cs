@@ -49,5 +49,17 @@ namespace IFSP_BET.Data
                 }
             }
         }
+
+        public static DataTable RankingSaldo()
+        {
+            var tabela = new DataTable();
+
+            using (var con = Conexao.Criar())
+            using (var adaptador = new SqlDataAdapter(
+                "SELECT Jogador, Saldo, Partidas FROM vw_RankingSaldo ORDER BY Saldo DESC, Jogador", con))
+                adaptador.Fill(tabela);
+
+            return tabela;
+        }
     }
 }

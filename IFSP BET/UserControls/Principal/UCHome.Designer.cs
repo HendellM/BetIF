@@ -47,6 +47,9 @@
             this.btnTigrinho = new System.Windows.Forms.Button();
             this.pnlRodape = new System.Windows.Forms.Panel();
             this.btnSair = new System.Windows.Forms.Button();
+            this.pnlRanking = new System.Windows.Forms.Panel();
+            this.label1 = new System.Windows.Forms.Label();
+            this.lvRanking = new System.Windows.Forms.ListView();
             this.pnlNavbar.SuspendLayout();
             this.pnlLogo.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pbLogo)).BeginInit();
@@ -55,6 +58,7 @@
             this.pnlVisitante.SuspendLayout();
             this.tblJogos.SuspendLayout();
             this.pnlRodape.SuspendLayout();
+            this.pnlRanking.SuspendLayout();
             this.SuspendLayout();
             // 
             // pnlNavbar
@@ -290,7 +294,7 @@
             this.pnlRodape.BackColor = System.Drawing.Color.Green;
             this.pnlRodape.Controls.Add(this.btnSair);
             this.pnlRodape.Dock = System.Windows.Forms.DockStyle.Bottom;
-            this.pnlRodape.Location = new System.Drawing.Point(0, 732);
+            this.pnlRodape.Location = new System.Drawing.Point(0, 854);
             this.pnlRodape.Name = "pnlRodape";
             this.pnlRodape.Size = new System.Drawing.Size(500, 47);
             this.pnlRodape.TabIndex = 2;
@@ -311,17 +315,51 @@
             this.btnSair.Visible = false;
             this.btnSair.Click += new System.EventHandler(this.btnSair_Click);
             // 
+            // pnlRanking
+            // 
+            this.pnlRanking.Controls.Add(this.lvRanking);
+            this.pnlRanking.Controls.Add(this.label1);
+            this.pnlRanking.Dock = System.Windows.Forms.DockStyle.Bottom;
+            this.pnlRanking.Location = new System.Drawing.Point(0, 603);
+            this.pnlRanking.Name = "pnlRanking";
+            this.pnlRanking.Size = new System.Drawing.Size(500, 251);
+            this.pnlRanking.TabIndex = 3;
+            this.pnlRanking.Paint += new System.Windows.Forms.PaintEventHandler(this.pnlRanking_Paint);
+            // 
+            // label1
+            // 
+            this.label1.AutoSize = true;
+            this.label1.Font = new System.Drawing.Font("Segoe UI", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label1.Location = new System.Drawing.Point(130, 6);
+            this.label1.Name = "label1";
+            this.label1.Size = new System.Drawing.Size(245, 30);
+            this.label1.TabIndex = 0;
+            this.label1.Text = "Quem tá com o pataco?";
+            this.label1.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            // 
+            // lvRanking
+            // 
+            this.lvRanking.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lvRanking.HideSelection = false;
+            this.lvRanking.Location = new System.Drawing.Point(58, 39);
+            this.lvRanking.Name = "lvRanking";
+            this.lvRanking.Size = new System.Drawing.Size(388, 197);
+            this.lvRanking.TabIndex = 1;
+            this.lvRanking.UseCompatibleStateImageBehavior = false;
+            this.lvRanking.SelectedIndexChanged += new System.EventHandler(this.lvRanking_SelectedIndexChanged);
+            // 
             // UCHome
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.AutoScroll = true;
             this.BackColor = System.Drawing.Color.White;
+            this.Controls.Add(this.pnlRanking);
             this.Controls.Add(this.tblJogos);
             this.Controls.Add(this.pnlRodape);
             this.Controls.Add(this.pnlNavbar);
             this.Name = "UCHome";
-            this.Size = new System.Drawing.Size(500, 779);
+            this.Size = new System.Drawing.Size(500, 901);
             this.Load += new System.EventHandler(this.UCHome_Load);
             this.pnlNavbar.ResumeLayout(false);
             this.pnlLogo.ResumeLayout(false);
@@ -331,6 +369,8 @@
             this.pnlVisitante.ResumeLayout(false);
             this.tblJogos.ResumeLayout(false);
             this.pnlRodape.ResumeLayout(false);
+            this.pnlRanking.ResumeLayout(false);
+            this.pnlRanking.PerformLayout();
             this.ResumeLayout(false);
 
         }
@@ -356,5 +396,8 @@
         private System.Windows.Forms.Button btn2;
         private System.Windows.Forms.Button button1;
         private System.Windows.Forms.Button button2;
+        private System.Windows.Forms.Panel pnlRanking;
+        private System.Windows.Forms.ListView lvRanking;
+        private System.Windows.Forms.Label label1;
     }
 }

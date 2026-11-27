@@ -1,4 +1,5 @@
-﻿using IFSP_BET.Services;
+﻿using IFSP_BET.Data;
+using IFSP_BET.Services;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
@@ -8,6 +9,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using Microsoft.Data.SqlClient;
 
 namespace IFSP_BET.UserControls.Principal
 {
@@ -30,6 +32,14 @@ namespace IFSP_BET.UserControls.Principal
             btnEntrar.Cursor = Cursors.Hand;
 
             pbFoto.SizeMode = PictureBoxSizeMode.StretchImage;
+
+            ConfigurarRanking(lvRanking);
+
+            _timerRanking.Tick += (s, e) => AtualizarRanking();
+            _timerRanking.Start();
+            Disposed += (s, e) => _timerRanking.Dispose();
+
+            AtualizarRanking();
         }
         private void btnEntrar_Click(object sender, EventArgs e)
         {
@@ -124,6 +134,64 @@ namespace IFSP_BET.UserControls.Principal
         {
             SairSolicitado?.Invoke(this, EventArgs.Empty);
         }
+        private readonly Timer _timerRanking = new Timer { Interval = 5000 };
 
+        private static void ConfigurarRanking(ListView lista)
+        {
+            lista.View = View.Details;
+            lista.FullRowSelect = true;
+            lista.HeaderStyle = ColumnHeaderStyle.Nonclickable;
+            lista.Columns.Clear();
+            lista.Columns.Add("#", 36);
+            lista.Columns.Add("Jogador", 150);
+            lista.Columns.Add("Saldo", 110, HorizontalAlignment.Right);
+            lista.Columns.Add("Jogos", 60, HorizontalAlignment.Right);
+        }
+
+        private void AtualizarRanking()
+        {
+            try
+            {
+                DataTable tabela = UsuarioRepository.RankingSaldo();
+
+                lvRanking.BeginUpdate();
+                lvRanking.Items.Clear();
+
+                int posicao = 1;
+                foreach (DataRow linha in tabela.Rows)
+                {
+                    string nome = Convert.ToString(linha["Jogador"]);
+
+                    var item = new ListViewItem(posicao.ToString());
+                    item.SubItems.Add(nome);
+                    item.SubItems.Add(Convert.ToDecimal(linha["Saldo"]).ToString("C"));
+                    item.SubItems.Add(Convert.ToString(linha["Partidas"]));
+
+                    if (Sessao.Logado && nome == Sessao.Nome)
+                    {
+                        item.Font = new Font(lvRanking.Font, FontStyle.Bold);
+                        item.BackColor = Color.FromArgb(220, 238, 227);
+                    }
+
+                    lvRanking.Items.Add(item);
+                    posicao++;
+                }
+
+                lvRanking.EndUpdate();
+            }
+            catch (SqlException)
+            {
+            }
+        }
+
+        private void pnlRanking_Paint(object sender, PaintEventArgs e)
+        {
+
+        }
+
+        private void lvRanking_SelectedIndexChanged(object sender, EventArgs e)
+        {
+
+        }
     }
 }

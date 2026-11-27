@@ -51,6 +51,23 @@ namespace IFSP_BET.UserControls.Jogos
 
         [Browsable(false), DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
         public bool Girando { get; private set; }
+        [Browsable(false), DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
+        public bool Turbo { get; set; }
+
+        private float VelocidadeDeGiro
+        {
+            get { return Turbo ? VelocidadeGiro * 2.3f : VelocidadeGiro; }
+        }
+
+        private float VelocidadeDeParada
+        {
+            get { return Turbo ? VelocidadeParada * 3f : VelocidadeParada; }
+        }
+
+        private int TempoDeParada(int coluna)
+        {
+            return Turbo ? 130 + coluna * 110 : TempoParada[coluna];
+        }
 
         public GradeTigrinho()
         {
@@ -132,7 +149,7 @@ namespace IFSP_BET.UserControls.Jogos
             Invalidate();
         }
 
-
+        
 
         private void Timer_Tick(object sender, EventArgs e)
         {
@@ -159,18 +176,17 @@ namespace IFSP_BET.UserControls.Jogos
                 if (_estado[c] == EstadoRolo.Parado) continue;
                 todosParados = false;
 
-  
-                if (_estado[c] == EstadoRolo.Girando && agora >= TempoParada[c])
+                if (_estado[c] == EstadoRolo.Girando && agora >= TempoDeParada(c))
                 {
                     _estado[c] = EstadoRolo.Parando;
 
                     for (int l = Linhas - 1; l >= 0; l--)
                         _fila[c].Enqueue(_final[l, c]);
 
-                    _faltam[c] = Linhas + 1;  
+                    _faltam[c] = Linhas + 1;
                 }
 
-                float velocidade = _estado[c] == EstadoRolo.Parando ? VelocidadeParada : VelocidadeGiro;
+                float velocidade = _estado[c] == EstadoRolo.Parando ? VelocidadeDeParada : VelocidadeDeGiro;
                 _deslocamento[c] += velocidade * dt;
 
                 while (_deslocamento[c] >= 1f)
@@ -195,7 +211,6 @@ namespace IFSP_BET.UserControls.Jogos
                 Terminar();
         }
 
-    
         private void Deslizar(int c)
         {
             for (int k = 3; k > 0; k--)

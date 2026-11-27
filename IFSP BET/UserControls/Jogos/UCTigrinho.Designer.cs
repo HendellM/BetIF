@@ -36,6 +36,7 @@
             this.lblResultado = new IFSP_BET.UserControls.Jogos.RotuloDourado();
             this.lblSaldo = new IFSP_BET.UserControls.Jogos.RotuloDourado();
             this.btnVoltar = new IFSP_BET.UserControls.Jogos.BotaoDourado();
+            this.chkTurbo = new System.Windows.Forms.CheckBox();
             this.pnlTopo.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             this.pnlRodape.SuspendLayout();
@@ -65,6 +66,7 @@
             // pnlRodape
             // 
             this.pnlRodape.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
+            this.pnlRodape.Controls.Add(this.chkTurbo);
             this.pnlRodape.Controls.Add(this.nudAposta);
             this.pnlRodape.Controls.Add(this.btnGirar);
             this.pnlRodape.Controls.Add(this.lblResultado);
@@ -92,7 +94,6 @@
             0,
             0,
             0});
-            this.nudAposta.ValueChanged += new System.EventHandler(this.nudAposta_ValueChanged);
             // 
             // btnGirar
             // 
@@ -142,6 +143,20 @@
             this.btnVoltar.UseVisualStyleBackColor = true;
             this.btnVoltar.Click += new System.EventHandler(this.btnVoltar_Click);
             // 
+            // chkTurbo
+            // 
+            this.chkTurbo.Appearance = System.Windows.Forms.Appearance.Button;
+            this.chkTurbo.AutoSize = true;
+            this.chkTurbo.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.chkTurbo.Font = new System.Drawing.Font("Segoe UI", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.chkTurbo.ForeColor = System.Drawing.Color.White;
+            this.chkTurbo.Location = new System.Drawing.Point(309, 36);
+            this.chkTurbo.Name = "chkTurbo";
+            this.chkTurbo.Size = new System.Drawing.Size(60, 30);
+            this.chkTurbo.TabIndex = 7;
+            this.chkTurbo.Text = "Turbo";
+            this.chkTurbo.UseVisualStyleBackColor = true;
+            // 
             // UCTigrinho
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
@@ -170,5 +185,6 @@
         BotaoGirar btnGirar;
         RotuloDourado lblResultado;
         private System.Windows.Forms.PictureBox pictureBox1;
+        private System.Windows.Forms.CheckBox chkTurbo;
     }
 }
