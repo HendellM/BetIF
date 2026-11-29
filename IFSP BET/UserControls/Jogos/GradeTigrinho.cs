@@ -107,7 +107,7 @@ namespace IFSP_BET.UserControls.Jogos
             LimparDestaques();
         }
 
-        // Gira e para exatamente na grade "final"; chama aoTerminar quando tudo parou
+      
         public void Girar(Simbolo[,] final, Action aoTerminar)
         {
             if (Girando) return;

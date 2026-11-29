@@ -13,11 +13,18 @@ GO
 
 CREATE TABLE Usuario (
     Id           INT IDENTITY(1,1) PRIMARY KEY,
-    Nome         VARCHAR(20)    NOT NULL UNIQUE,
+    Nome         VARCHAR(20) COLLATE Latin1_General_CS_AS NOT NULL,
+    Salt         VARBINARY(16)  NOT NULL,
     Senha        VARBINARY(32)  NOT NULL,
     Foto         VARBINARY(MAX) NOT NULL,
     Saldo        DECIMAL(12,2)  NOT NULL DEFAULT 100,
     DataCadastro DATETIME       NOT NULL DEFAULT GETDATE(),
+    CONSTRAINT UQ_Usuario_Nome UNIQUE (Nome),
+    CONSTRAINT CK_Usuario_Nome CHECK (
+        LEN(Nome) >= 3
+        AND Nome COLLATE Latin1_General_BIN2 LIKE '[A-Za-z]%'
+        AND Nome COLLATE Latin1_General_BIN2 NOT LIKE '%[^A-Za-z0-9_]%'
+    ),
     CONSTRAINT CK_Usuario_Saldo CHECK (Saldo >= 0)
 );
 GO

@@ -41,6 +41,7 @@
             this.panel2 = new System.Windows.Forms.Panel();
             this.picFoto = new System.Windows.Forms.PictureBox();
             this.logo = new System.Windows.Forms.PictureBox();
+            this.lblRegras = new System.Windows.Forms.Label();
             ((System.ComponentModel.ISupportInitialize)(this.picFoto)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.logo)).BeginInit();
             this.SuspendLayout();
@@ -49,7 +50,7 @@
             // 
             this.btnVoltar.FlatStyle = System.Windows.Forms.FlatStyle.System;
             this.btnVoltar.Font = new System.Drawing.Font("Bahnschrift", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnVoltar.Location = new System.Drawing.Point(204, 429);
+            this.btnVoltar.Location = new System.Drawing.Point(221, 538);
             this.btnVoltar.Name = "btnVoltar";
             this.btnVoltar.Size = new System.Drawing.Size(90, 25);
             this.btnVoltar.TabIndex = 24;
@@ -61,7 +62,7 @@
             // 
             this.btnCadastrar.FlatStyle = System.Windows.Forms.FlatStyle.System;
             this.btnCadastrar.Font = new System.Drawing.Font("Bahnschrift", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnCadastrar.Location = new System.Drawing.Point(189, 392);
+            this.btnCadastrar.Location = new System.Drawing.Point(200, 501);
             this.btnCadastrar.Name = "btnCadastrar";
             this.btnCadastrar.Size = new System.Drawing.Size(122, 31);
             this.btnCadastrar.TabIndex = 5;
@@ -71,27 +72,29 @@
             // 
             // txtSenha
             // 
-            this.txtSenha.Location = new System.Drawing.Point(66, 301);
+            this.txtSenha.Location = new System.Drawing.Point(66, 286);
             this.txtSenha.MaxLength = 30;
             this.txtSenha.Name = "txtSenha";
             this.txtSenha.PasswordChar = '*';
             this.txtSenha.Size = new System.Drawing.Size(256, 20);
             this.txtSenha.TabIndex = 2;
             this.txtSenha.UseSystemPasswordChar = true;
+            this.txtSenha.TextChanged += new System.EventHandler(this.CamposAlterados);
             // 
             // txtNome
             // 
-            this.txtNome.Location = new System.Drawing.Point(66, 247);
+            this.txtNome.Location = new System.Drawing.Point(66, 232);
             this.txtNome.MaxLength = 20;
             this.txtNome.Name = "txtNome";
             this.txtNome.Size = new System.Drawing.Size(256, 20);
             this.txtNome.TabIndex = 1;
+            this.txtNome.TextChanged += new System.EventHandler(this.CamposAlterados);
             // 
             // label2
             // 
             this.label2.AutoSize = true;
             this.label2.Font = new System.Drawing.Font("Bahnschrift", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label2.Location = new System.Drawing.Point(61, 270);
+            this.label2.Location = new System.Drawing.Point(61, 255);
             this.label2.Name = "label2";
             this.label2.Size = new System.Drawing.Size(85, 29);
             this.label2.TabIndex = 23;
@@ -101,7 +104,7 @@
             // 
             this.label1.AutoSize = true;
             this.label1.Font = new System.Drawing.Font("Bahnschrift", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label1.Location = new System.Drawing.Point(61, 215);
+            this.label1.Location = new System.Drawing.Point(61, 200);
             this.label1.Name = "label1";
             this.label1.Size = new System.Drawing.Size(82, 29);
             this.label1.TabIndex = 21;
@@ -120,7 +123,7 @@
             // 
             this.label3.AutoSize = true;
             this.label3.Font = new System.Drawing.Font("Bahnschrift", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label3.Location = new System.Drawing.Point(61, 322);
+            this.label3.Location = new System.Drawing.Point(61, 317);
             this.label3.Name = "label3";
             this.label3.Size = new System.Drawing.Size(197, 29);
             this.label3.TabIndex = 26;
@@ -128,7 +131,7 @@
             // 
             // txtConfirmarSenha
             // 
-            this.txtConfirmarSenha.Location = new System.Drawing.Point(66, 354);
+            this.txtConfirmarSenha.Location = new System.Drawing.Point(66, 349);
             this.txtConfirmarSenha.MaxLength = 30;
             this.txtConfirmarSenha.Name = "txtConfirmarSenha";
             this.txtConfirmarSenha.PasswordChar = '*';
@@ -140,7 +143,7 @@
             // 
             this.btnEscolherFoto.FlatStyle = System.Windows.Forms.FlatStyle.System;
             this.btnEscolherFoto.Font = new System.Drawing.Font("Bahnschrift", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnEscolherFoto.Location = new System.Drawing.Point(331, 350);
+            this.btnEscolherFoto.Location = new System.Drawing.Point(331, 317);
             this.btnEscolherFoto.Name = "btnEscolherFoto";
             this.btnEscolherFoto.Size = new System.Drawing.Size(100, 25);
             this.btnEscolherFoto.TabIndex = 4;
@@ -160,7 +163,7 @@
             // picFoto
             // 
             this.picFoto.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.picFoto.Location = new System.Drawing.Point(331, 239);
+            this.picFoto.Location = new System.Drawing.Point(331, 206);
             this.picFoto.Name = "picFoto";
             this.picFoto.Size = new System.Drawing.Size(100, 100);
             this.picFoto.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
@@ -179,11 +182,21 @@
             this.logo.TabStop = false;
             this.logo.Click += new System.EventHandler(this.logo_Click);
             // 
+            // lblRegras
+            // 
+            this.lblRegras.Font = new System.Drawing.Font("Bahnschrift", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblRegras.Location = new System.Drawing.Point(63, 376);
+            this.lblRegras.Name = "lblRegras";
+            this.lblRegras.Size = new System.Drawing.Size(259, 122);
+            this.lblRegras.TabIndex = 29;
+            this.lblRegras.Click += new System.EventHandler(this.lblRegras_Click);
+            // 
             // UCCadastro
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.White;
+            this.Controls.Add(this.lblRegras);
             this.Controls.Add(this.btnEscolherFoto);
             this.Controls.Add(this.picFoto);
             this.Controls.Add(this.txtConfirmarSenha);
@@ -222,5 +235,6 @@
         private System.Windows.Forms.PictureBox picFoto;
         private System.Windows.Forms.Button btnEscolherFoto;
         private System.Windows.Forms.Panel panel2;
+        private System.Windows.Forms.Label lblRegras;
     }
 }

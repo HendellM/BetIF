@@ -58,11 +58,11 @@
             // 
             this.label2.AutoSize = true;
             this.label2.Font = new System.Drawing.Font("Yu Gothic UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label2.Location = new System.Drawing.Point(179, 425);
+            this.label2.Location = new System.Drawing.Point(171, 425);
             this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(122, 21);
+            this.label2.Size = new System.Drawing.Size(152, 21);
             this.label2.TabIndex = 2;
-            this.label2.Text = "Hendell Miguel";
+            this.label2.Text = "por Hendell Miguel";
             this.label2.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
             // UCCarregamento

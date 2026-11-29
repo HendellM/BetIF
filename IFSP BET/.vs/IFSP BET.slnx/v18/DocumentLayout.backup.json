@@ -3,31 +3,75 @@
   "WorkspaceRootPath": "C:\\Programa\u00E7\u00E3o\\winform\\IFSPBet\\IFSP BET\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{72E8E68A-5A30-4EB0-97B7-F60373B46244}|IFSP BET.csproj|c:\\programa\u00E7\u00E3o\\winform\\ifspbet\\ifsp bet\\usercontrols\\jogos\\ucaviator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{72E8E68A-5A30-4EB0-97B7-F60373B46244}|IFSP BET.csproj|solutionrelative:usercontrols\\jogos\\ucaviator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{72E8E68A-5A30-4EB0-97B7-F60373B46244}|IFSP BET.csproj|C:\\Programa\u00E7\u00E3o\\winform\\IFSPBet\\IFSP BET\\usercontrols\\autentica\u00E7\u00E3o\\uccadastro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{72E8E68A-5A30-4EB0-97B7-F60373B46244}|IFSP BET.csproj|solutionrelative:usercontrols\\autentica\u00E7\u00E3o\\uccadastro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{72E8E68A-5A30-4EB0-97B7-F60373B46244}|IFSP BET.csproj|C:\\Programa\u00E7\u00E3o\\winform\\IFSPBet\\IFSP BET\\usercontrols\\jogos\\uccaracoroa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{72E8E68A-5A30-4EB0-97B7-F60373B46244}|IFSP BET.csproj|solutionrelative:usercontrols\\jogos\\uccaracoroa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{72E8E68A-5A30-4EB0-97B7-F60373B46244}|IFSP BET.csproj|C:\\Programa\u00E7\u00E3o\\winform\\IFSPBet\\IFSP BET\\usercontrols\\autentica\u00E7\u00E3o\\uccadastro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72E8E68A-5A30-4EB0-97B7-F60373B46244}|IFSP BET.csproj|solutionrelative:usercontrols\\autentica\u00E7\u00E3o\\uccadastro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|IFSP BET||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{72E8E68A-5A30-4EB0-97B7-F60373B46244}|IFSP BET.csproj|c:\\programa\u00E7\u00E3o\\winform\\ifspbet\\ifsp bet\\usercontrols\\principal\\uchome.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{72E8E68A-5A30-4EB0-97B7-F60373B46244}|IFSP BET.csproj|C:\\Programa\u00E7\u00E3o\\winform\\IFSPBet\\IFSP BET\\usercontrols\\principal\\uchome.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{72E8E68A-5A30-4EB0-97B7-F60373B46244}|IFSP BET.csproj|solutionrelative:usercontrols\\principal\\uchome.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{72E8E68A-5A30-4EB0-97B7-F60373B46244}|IFSP BET.csproj|C:\\Programa\u00E7\u00E3o\\winform\\IFSPBet\\IFSP BET\\formprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{72E8E68A-5A30-4EB0-97B7-F60373B46244}|IFSP BET.csproj|solutionrelative:formprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{72E8E68A-5A30-4EB0-97B7-F60373B46244}|IFSP BET.csproj|c:\\programa\u00E7\u00E3o\\winform\\ifspbet\\ifsp bet\\usercontrols\\inicializa\u00E7\u00E3o\\uccarregamento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{72E8E68A-5A30-4EB0-97B7-F60373B46244}|IFSP BET.csproj|solutionrelative:usercontrols\\inicializa\u00E7\u00E3o\\uccarregamento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{72E8E68A-5A30-4EB0-97B7-F60373B46244}|IFSP BET.csproj|c:\\programa\u00E7\u00E3o\\winform\\ifspbet\\ifsp bet\\usercontrols\\inicializa\u00E7\u00E3o\\uccarregamento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{72E8E68A-5A30-4EB0-97B7-F60373B46244}|IFSP BET.csproj|C:\\Programa\u00E7\u00E3o\\winform\\IFSPBet\\IFSP BET\\usercontrols\\jogos\\gradetigrinho.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72E8E68A-5A30-4EB0-97B7-F60373B46244}|IFSP BET.csproj|solutionrelative:usercontrols\\jogos\\gradetigrinho.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72E8E68A-5A30-4EB0-97B7-F60373B46244}|IFSP BET.csproj|C:\\Programa\u00E7\u00E3o\\winform\\IFSPBet\\IFSP BET\\usercontrols\\jogos\\gradetigrinho.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{72E8E68A-5A30-4EB0-97B7-F60373B46244}|IFSP BET.csproj|solutionrelative:usercontrols\\jogos\\gradetigrinho.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72E8E68A-5A30-4EB0-97B7-F60373B46244}|IFSP BET.csproj|C:\\Programa\u00E7\u00E3o\\winform\\IFSPBet\\IFSP BET\\usercontrols\\inicializa\u00E7\u00E3o\\uccarregamento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{72E8E68A-5A30-4EB0-97B7-F60373B46244}|IFSP BET.csproj|solutionrelative:usercontrols\\inicializa\u00E7\u00E3o\\uccarregamento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{72E8E68A-5A30-4EB0-97B7-F60373B46244}|IFSP BET.csproj|c:\\programa\u00E7\u00E3o\\winform\\ifspbet\\ifsp bet\\properties\\resources.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
-      "RelativeMoniker": "D:0:0:{72E8E68A-5A30-4EB0-97B7-F60373B46244}|IFSP BET.csproj|solutionrelative:properties\\resources.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+      "AbsoluteMoniker": "D:0:0:{72E8E68A-5A30-4EB0-97B7-F60373B46244}|IFSP BET.csproj|C:\\Programa\u00E7\u00E3o\\winform\\IFSPBet\\IFSP BET\\usercontrols\\autentica\u00E7\u00E3o\\uclogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72E8E68A-5A30-4EB0-97B7-F60373B46244}|IFSP BET.csproj|solutionrelative:usercontrols\\autentica\u00E7\u00E3o\\uclogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72E8E68A-5A30-4EB0-97B7-F60373B46244}|IFSP BET.csproj|C:\\Programa\u00E7\u00E3o\\winform\\IFSPBet\\IFSP BET\\usercontrols\\autentica\u00E7\u00E3o\\uclogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{72E8E68A-5A30-4EB0-97B7-F60373B46244}|IFSP BET.csproj|solutionrelative:usercontrols\\autentica\u00E7\u00E3o\\uclogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72E8E68A-5A30-4EB0-97B7-F60373B46244}|IFSP BET.csproj|C:\\Programa\u00E7\u00E3o\\winform\\IFSPBet\\IFSP BET\\services\\sessao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72E8E68A-5A30-4EB0-97B7-F60373B46244}|IFSP BET.csproj|solutionrelative:services\\sessao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72E8E68A-5A30-4EB0-97B7-F60373B46244}|IFSP BET.csproj|C:\\Programa\u00E7\u00E3o\\winform\\IFSPBet\\IFSP BET\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72E8E68A-5A30-4EB0-97B7-F60373B46244}|IFSP BET.csproj|solutionrelative:models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72E8E68A-5A30-4EB0-97B7-F60373B46244}|IFSP BET.csproj|C:\\Programa\u00E7\u00E3o\\winform\\IFSPBet\\IFSP BET\\jogos\\motortigrinho.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72E8E68A-5A30-4EB0-97B7-F60373B46244}|IFSP BET.csproj|solutionrelative:jogos\\motortigrinho.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72E8E68A-5A30-4EB0-97B7-F60373B46244}|IFSP BET.csproj|C:\\Programa\u00E7\u00E3o\\winform\\IFSPBet\\IFSP BET\\data\\usuariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72E8E68A-5A30-4EB0-97B7-F60373B46244}|IFSP BET.csproj|solutionrelative:data\\usuariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72E8E68A-5A30-4EB0-97B7-F60373B46244}|IFSP BET.csproj|C:\\Programa\u00E7\u00E3o\\winform\\IFSPBet\\IFSP BET\\data\\partidarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72E8E68A-5A30-4EB0-97B7-F60373B46244}|IFSP BET.csproj|solutionrelative:data\\partidarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72E8E68A-5A30-4EB0-97B7-F60373B46244}|IFSP BET.csproj|C:\\Programa\u00E7\u00E3o\\winform\\IFSPBet\\IFSP BET\\data\\imagemutil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72E8E68A-5A30-4EB0-97B7-F60373B46244}|IFSP BET.csproj|solutionrelative:data\\imagemutil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72E8E68A-5A30-4EB0-97B7-F60373B46244}|IFSP BET.csproj|C:\\Programa\u00E7\u00E3o\\winform\\IFSPBet\\IFSP BET\\data\\conexao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72E8E68A-5A30-4EB0-97B7-F60373B46244}|IFSP BET.csproj|solutionrelative:data\\conexao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72E8E68A-5A30-4EB0-97B7-F60373B46244}|IFSP BET.csproj|C:\\Programa\u00E7\u00E3o\\winform\\IFSPBet\\IFSP BET\\data\\anunciorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72E8E68A-5A30-4EB0-97B7-F60373B46244}|IFSP BET.csproj|solutionrelative:data\\anunciorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|IFSP BET||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
     }
   ],
   "DocumentGroupContainers": [
@@ -37,37 +81,35 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "UCAviator.cs",
-              "DocumentMoniker": "C:\\Programa\u00E7\u00E3o\\winform\\IFSPBet\\IFSP BET\\UserControls\\Jogos\\UCAviator.cs",
-              "RelativeDocumentMoniker": "UserControls\\Jogos\\UCAviator.cs",
-              "ToolTip": "C:\\Programa\u00E7\u00E3o\\winform\\IFSPBet\\IFSP BET\\UserControls\\Jogos\\UCAviator.cs",
-              "RelativeToolTip": "UserControls\\Jogos\\UCAviator.cs",
-              "ViewState": "AgIAAGMAAAAAAAAAAIA4wHMAAAAPAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-27T10:16:17.535Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "UCCarregamento.cs",
+              "DocumentIndex": 3,
+              "Title": "UCCarregamento.cs [Design]",
               "DocumentMoniker": "C:\\Programa\u00E7\u00E3o\\winform\\IFSPBet\\IFSP BET\\UserControls\\Inicializa\u00E7\u00E3o\\UCCarregamento.cs",
               "RelativeDocumentMoniker": "UserControls\\Inicializa\u00E7\u00E3o\\UCCarregamento.cs",
-              "ToolTip": "C:\\Programa\u00E7\u00E3o\\winform\\IFSPBet\\IFSP BET\\UserControls\\Inicializa\u00E7\u00E3o\\UCCarregamento.cs",
-              "RelativeToolTip": "UserControls\\Inicializa\u00E7\u00E3o\\UCCarregamento.cs",
-              "ViewState": "AgIAAA4AAAAAAAAAAIA8wCMAAAAAAAAAAAAAAA==",
+              "ToolTip": "C:\\Programa\u00E7\u00E3o\\winform\\IFSPBet\\IFSP BET\\UserControls\\Inicializa\u00E7\u00E3o\\UCCarregamento.cs [Design]",
+              "RelativeToolTip": "UserControls\\Inicializa\u00E7\u00E3o\\UCCarregamento.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-27T10:09:37.126Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-28T19:50:19.059Z",
+              "EditorCaption": " [Design]"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 7,
+              "Title": "UCLogin.cs",
+              "DocumentMoniker": "C:\\Programa\u00E7\u00E3o\\winform\\IFSPBet\\IFSP BET\\UserControls\\Autentica\u00E7\u00E3o\\UCLogin.cs",
+              "RelativeDocumentMoniker": "UserControls\\Autentica\u00E7\u00E3o\\UCLogin.cs",
+              "ToolTip": "C:\\Programa\u00E7\u00E3o\\winform\\IFSPBet\\IFSP BET\\UserControls\\Autentica\u00E7\u00E3o\\UCLogin.cs",
+              "RelativeToolTip": "UserControls\\Autentica\u00E7\u00E3o\\UCLogin.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T19:50:12.997Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "UCHome.cs [Design]",
               "DocumentMoniker": "C:\\Programa\u00E7\u00E3o\\winform\\IFSPBet\\IFSP BET\\UserControls\\Principal\\UCHome.cs",
               "RelativeDocumentMoniker": "UserControls\\Principal\\UCHome.cs",
@@ -79,40 +121,181 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "FormPrincipal.cs",
-              "DocumentMoniker": "C:\\Programa\u00E7\u00E3o\\winform\\IFSPBet\\IFSP BET\\FormPrincipal.cs",
-              "RelativeDocumentMoniker": "FormPrincipal.cs",
-              "ToolTip": "C:\\Programa\u00E7\u00E3o\\winform\\IFSPBet\\IFSP BET\\FormPrincipal.cs",
-              "RelativeToolTip": "FormPrincipal.cs",
-              "ViewState": "AgIAAEYAAAAAAAAAAAAAAGEAAAAJAAAAAAAAAA==",
+              "DocumentIndex": 0,
+              "Title": "UCCadastro.cs [Design]",
+              "DocumentMoniker": "C:\\Programa\u00E7\u00E3o\\winform\\IFSPBet\\IFSP BET\\UserControls\\Autentica\u00E7\u00E3o\\UCCadastro.cs",
+              "RelativeDocumentMoniker": "UserControls\\Autentica\u00E7\u00E3o\\UCCadastro.cs",
+              "ToolTip": "C:\\Programa\u00E7\u00E3o\\winform\\IFSPBet\\IFSP BET\\UserControls\\Autentica\u00E7\u00E3o\\UCCadastro.cs [Design]",
+              "RelativeToolTip": "UserControls\\Autentica\u00E7\u00E3o\\UCCadastro.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-26T04:16:32.394Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "UCCaraCoroa.cs [Design]",
-              "DocumentMoniker": "C:\\Programa\u00E7\u00E3o\\winform\\IFSPBet\\IFSP BET\\UserControls\\Jogos\\UCCaraCoroa.cs",
-              "RelativeDocumentMoniker": "UserControls\\Jogos\\UCCaraCoroa.cs",
-              "ToolTip": "C:\\Programa\u00E7\u00E3o\\winform\\IFSPBet\\IFSP BET\\UserControls\\Jogos\\UCCaraCoroa.cs [Design]",
-              "RelativeToolTip": "UserControls\\Jogos\\UCCaraCoroa.cs [Design]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-25T13:03:35.349Z",
+              "WhenOpened": "2026-11-28T19:50:03.81Z",
               "EditorCaption": " [Design]"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 1,
+              "Title": "UCCadastro.cs",
+              "DocumentMoniker": "C:\\Programa\u00E7\u00E3o\\winform\\IFSPBet\\IFSP BET\\UserControls\\Autentica\u00E7\u00E3o\\UCCadastro.cs",
+              "RelativeDocumentMoniker": "UserControls\\Autentica\u00E7\u00E3o\\UCCadastro.cs",
+              "ToolTip": "C:\\Programa\u00E7\u00E3o\\winform\\IFSPBet\\IFSP BET\\UserControls\\Autentica\u00E7\u00E3o\\UCCadastro.cs",
+              "RelativeToolTip": "UserControls\\Autentica\u00E7\u00E3o\\UCCadastro.cs",
+              "ViewState": "AgIAAJIAAAAAAAAAAAAnwKIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T19:50:06.56Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "GradeTigrinho.cs [Design]",
+              "DocumentMoniker": "C:\\Programa\u00E7\u00E3o\\winform\\IFSPBet\\IFSP BET\\UserControls\\Jogos\\GradeTigrinho.cs",
+              "RelativeDocumentMoniker": "UserControls\\Jogos\\GradeTigrinho.cs",
+              "ToolTip": "C:\\Programa\u00E7\u00E3o\\winform\\IFSPBet\\IFSP BET\\UserControls\\Jogos\\GradeTigrinho.cs [Design]",
+              "RelativeToolTip": "UserControls\\Jogos\\GradeTigrinho.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T19:51:48.784Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GradeTigrinho.cs",
+              "DocumentMoniker": "C:\\Programa\u00E7\u00E3o\\winform\\IFSPBet\\IFSP BET\\UserControls\\Jogos\\GradeTigrinho.cs",
+              "RelativeDocumentMoniker": "UserControls\\Jogos\\GradeTigrinho.cs",
+              "ToolTip": "C:\\Programa\u00E7\u00E3o\\winform\\IFSPBet\\IFSP BET\\UserControls\\Jogos\\GradeTigrinho.cs",
+              "RelativeToolTip": "UserControls\\Jogos\\GradeTigrinho.cs",
+              "ViewState": "AgIAAF4BAAAAAAAAAAAAAG0AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T19:51:50.69Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UCLogin.cs [Design]",
+              "DocumentMoniker": "C:\\Programa\u00E7\u00E3o\\winform\\IFSPBet\\IFSP BET\\UserControls\\Autentica\u00E7\u00E3o\\UCLogin.cs",
+              "RelativeDocumentMoniker": "UserControls\\Autentica\u00E7\u00E3o\\UCLogin.cs",
+              "ToolTip": "C:\\Programa\u00E7\u00E3o\\winform\\IFSPBet\\IFSP BET\\UserControls\\Autentica\u00E7\u00E3o\\UCLogin.cs [Design]",
+              "RelativeToolTip": "UserControls\\Autentica\u00E7\u00E3o\\UCLogin.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T19:50:11.434Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UCCarregamento.cs",
+              "DocumentMoniker": "C:\\Programa\u00E7\u00E3o\\winform\\IFSPBet\\IFSP BET\\UserControls\\Inicializa\u00E7\u00E3o\\UCCarregamento.cs",
+              "RelativeDocumentMoniker": "UserControls\\Inicializa\u00E7\u00E3o\\UCCarregamento.cs",
+              "ToolTip": "C:\\Programa\u00E7\u00E3o\\winform\\IFSPBet\\IFSP BET\\UserControls\\Inicializa\u00E7\u00E3o\\UCCarregamento.cs",
+              "RelativeToolTip": "UserControls\\Inicializa\u00E7\u00E3o\\UCCarregamento.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T10:09:37.126Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Sessao.cs",
+              "DocumentMoniker": "C:\\Programa\u00E7\u00E3o\\winform\\IFSPBet\\IFSP BET\\Services\\Sessao.cs",
+              "RelativeDocumentMoniker": "Services\\Sessao.cs",
+              "ToolTip": "C:\\Programa\u00E7\u00E3o\\winform\\IFSPBet\\IFSP BET\\Services\\Sessao.cs",
+              "RelativeToolTip": "Services\\Sessao.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T19:49:57.467Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\Programa\u00E7\u00E3o\\winform\\IFSPBet\\IFSP BET\\Models\\Usuario.cs",
+              "RelativeDocumentMoniker": "Models\\Usuario.cs",
+              "ToolTip": "C:\\Programa\u00E7\u00E3o\\winform\\IFSPBet\\IFSP BET\\Models\\Usuario.cs",
+              "RelativeToolTip": "Models\\Usuario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T19:49:49.639Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MotorTigrinho.cs",
+              "DocumentMoniker": "C:\\Programa\u00E7\u00E3o\\winform\\IFSPBet\\IFSP BET\\Jogos\\MotorTigrinho.cs",
+              "RelativeDocumentMoniker": "Jogos\\MotorTigrinho.cs",
+              "ToolTip": "C:\\Programa\u00E7\u00E3o\\winform\\IFSPBet\\IFSP BET\\Jogos\\MotorTigrinho.cs",
+              "RelativeToolTip": "Jogos\\MotorTigrinho.cs",
+              "ViewState": "AgIAAJEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T19:49:39.905Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "UsuarioRepository.cs",
+              "DocumentMoniker": "C:\\Programa\u00E7\u00E3o\\winform\\IFSPBet\\IFSP BET\\Data\\UsuarioRepository.cs",
+              "RelativeDocumentMoniker": "Data\\UsuarioRepository.cs",
+              "ToolTip": "C:\\Programa\u00E7\u00E3o\\winform\\IFSPBet\\IFSP BET\\Data\\UsuarioRepository.cs",
+              "RelativeToolTip": "Data\\UsuarioRepository.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T19:49:36.515Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "PartidaRepository.cs",
+              "DocumentMoniker": "C:\\Programa\u00E7\u00E3o\\winform\\IFSPBet\\IFSP BET\\Data\\PartidaRepository.cs",
+              "RelativeDocumentMoniker": "Data\\PartidaRepository.cs",
+              "ToolTip": "C:\\Programa\u00E7\u00E3o\\winform\\IFSPBet\\IFSP BET\\Data\\PartidaRepository.cs",
+              "RelativeToolTip": "Data\\PartidaRepository.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T19:49:33.437Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ImagemUtil.cs",
+              "DocumentMoniker": "C:\\Programa\u00E7\u00E3o\\winform\\IFSPBet\\IFSP BET\\Data\\ImagemUtil.cs",
+              "RelativeDocumentMoniker": "Data\\ImagemUtil.cs",
+              "ToolTip": "C:\\Programa\u00E7\u00E3o\\winform\\IFSPBet\\IFSP BET\\Data\\ImagemUtil.cs",
+              "RelativeToolTip": "Data\\ImagemUtil.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T19:49:30.703Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Conexao.cs",
+              "DocumentMoniker": "C:\\Programa\u00E7\u00E3o\\winform\\IFSPBet\\IFSP BET\\Data\\Conexao.cs",
+              "RelativeDocumentMoniker": "Data\\Conexao.cs",
+              "ToolTip": "C:\\Programa\u00E7\u00E3o\\winform\\IFSPBet\\IFSP BET\\Data\\Conexao.cs",
+              "RelativeToolTip": "Data\\Conexao.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T19:49:28.843Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AnuncioRepository.cs",
+              "DocumentMoniker": "C:\\Programa\u00E7\u00E3o\\winform\\IFSPBet\\IFSP BET\\Data\\AnuncioRepository.cs",
+              "RelativeDocumentMoniker": "Data\\AnuncioRepository.cs",
+              "ToolTip": "C:\\Programa\u00E7\u00E3o\\winform\\IFSPBet\\IFSP BET\\Data\\AnuncioRepository.cs",
+              "RelativeToolTip": "Data\\AnuncioRepository.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T19:49:25.52Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
               "Title": "IFSP BET",
               "DocumentMoniker": "C:\\Programa\u00E7\u00E3o\\winform\\IFSPBet\\IFSP BET\\IFSP BET.csproj",
               "RelativeDocumentMoniker": "IFSP BET.csproj",
               "ToolTip": "C:\\Programa\u00E7\u00E3o\\winform\\IFSPBet\\IFSP BET\\IFSP BET.csproj",
               "RelativeToolTip": "IFSP BET.csproj",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
-              "WhenOpened": "2026-11-27T10:40:02.164Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-27T10:40:02.164Z"
             }
           ]
         }

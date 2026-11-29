@@ -2,21 +2,32 @@ USE IFSP_BET;
 GO
 
 CREATE OR ALTER PROCEDURE usp_CadastrarUsuario
-    @Nome  VARCHAR(20),
-    @Senha VARCHAR(30),
+    @Nome  VARCHAR(100),
+    @Senha VARCHAR(100),
     @Foto  VARBINARY(MAX)
 AS
 BEGIN
     SET NOCOUNT ON;
 
-    IF LEN(LTRIM(RTRIM(@Nome))) = 0 OR LEN(@Senha) = 0
-        THROW 50001, 'Nome e senha são obrigatórios.', 1;
+    DECLARE @erro NVARCHAR(200) = dbo.fn_ValidarCadastro(@Nome, @Senha);
+    IF @erro IS NOT NULL
+        THROW 50001, @erro, 1;
 
     IF dbo.fn_NomeEmUso(@Nome) = 1
         THROW 50002, 'Este nome já está em uso.', 1;
 
-    INSERT INTO Usuario (Nome, Senha, Foto)
-    VALUES (@Nome, dbo.fn_HashSenha(@Senha), @Foto);
+    DECLARE @salt VARBINARY(16) = CRYPT_GEN_RANDOM(16);
+
+    BEGIN TRY
+        INSERT INTO Usuario (Nome, Salt, Senha, Foto)
+        VALUES (@Nome, @salt, dbo.fn_HashSenha(@salt, @Senha), @Foto);
+    END TRY
+    BEGIN CATCH
+        IF ERROR_NUMBER() IN (2601, 2627)
+            THROW 50002, 'Este nome já está em uso.', 1;
+
+        THROW;
+    END CATCH;
 
     SELECT SCOPE_IDENTITY() AS Id;
 END;
@@ -29,8 +40,13 @@ AS
 BEGIN
     SET NOCOUNT ON;
 
-    IF NOT EXISTS (SELECT 1 FROM Usuario
-                   WHERE Nome = @Nome AND Senha = dbo.fn_HashSenha(@Senha))
+    DECLARE @salt VARBINARY(16), @hash VARBINARY(32);
+
+    SELECT @salt = Salt, @hash = Senha
+    FROM   Usuario
+    WHERE  Nome = @Nome;
+
+    IF @salt IS NULL OR @hash <> dbo.fn_HashSenha(@salt, @Senha)
         THROW 50003, 'Nome ou senha inválidos.', 1;
 
     SELECT Id, Nome, Saldo, Foto
